@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DesviaDaBomba" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/laranja</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorSecondary">@color/verde</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+    </style>
+
+    <style name="BotaoPrincipal" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="TextoBranco">
+        <item name="android:textColor">@color/branco</item>
+    </style>
+</resources>

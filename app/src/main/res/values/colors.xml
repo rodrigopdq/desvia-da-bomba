@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#14182E</color>
+    <color name="fundo_card">#222849</color>
+    <color name="celula_vazia">#2C3360</color>
+    <color name="laranja">#FF7A1A</color>
+    <color name="verde">#2ECC71</color>
+    <color name="verde_claro">#A8F0C6</color>
+    <color name="vermelho">#E74C3C</color>
+    <color name="vermelho_escuro">#4A121A</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="texto_secundario">#B0B6D6</color>
+    <color name="ouro">#FFD54F</color>
+    <color name="prata">#CFD8DC</color>
+    <color name="bronze">#D7A26C</color>
+    <color name="texto_escuro">#1B1B1B</color>
+</resources>

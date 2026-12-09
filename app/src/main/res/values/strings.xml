@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Desvia da Bomba</string>
+
+    <!-- Tela inicial -->
+    <string name="subtitulo">Pegue os diamantes. Fuja das bombas!</string>
+    <string name="recorde_label">SEU RECORDE</string>
+    <string name="hint_apelido">Seu apelido</string>
+    <string name="btn_jogar">JOGAR</string>
+    <string name="btn_historico">HISTÓRICO DE JOGADAS</string>
+    <string name="como_jogar_titulo">Como jogar</string>
+    <string name="como_jogar_texto">• Toque nos 💎 antes que sumam: +10 pontos\n• 5 acertos seguidos ativam o combo: +5 de bônus por acerto\n• Tocar numa 💣 tira 15 pontos e uma vida (❤️)\n• Tocar em casa vazia tira 2 pontos\n• A partida acaba em 30 segundos ou ao perder as 3 vidas\n• Quanto mais pontos, mais rápido o jogo fica</string>
+    <string name="erro_apelido">Informe um apelido para jogar</string>
+
+    <!-- Jogo -->
+    <string name="btn_desistir">Desistir</string>
+    <string name="pontos_formato">Pontos: %1$d</string>
+    <string name="tempo_formato">⏱ %1$ds</string>
+    <string name="motivo_tempo">Tempo esgotado!</string>
+    <string name="motivo_bombas">Você explodiu 3 bombas!</string>
+    <string name="fim_titulo">Fim de jogo</string>
+    <string name="fim_titulo_recorde">🏆 NOVO RECORDE!</string>
+    <string name="fim_mensagem">%1$s\n\nPontuação final: %2$d\nAcertos: %3$d\nBombas tocadas: %4$d\nDuração: %5$ds</string>
+    <string name="btn_jogar_novamente">Jogar novamente</string>
+    <string name="btn_tela_inicial">Tela inicial</string>
+    <string name="desistir_titulo">Partida pausada</string>
+    <string name="desistir_mensagem">Deseja desistir da partida? Ela não será registrada.</string>
+    <string name="btn_continuar">Continuar</string>
+    <string name="ws_enviado">Partida registrada no servidor ✔</string>
+    <string name="ws_falha_envio">Sem conexão com o servidor. O recorde local foi mantido.</string>
+
+    <!-- Histórico -->
+    <string name="historico_titulo">Histórico de Jogadas</string>
+    <string name="btn_recentes">10 Recentes</string>
+    <string name="btn_top10">Top 10</string>
+    <string name="btn_tentar_novamente">Tentar novamente</string>
+    <string name="btn_log_http">Ver JSON</string>
+    <string name="historico_vazio">Nenhuma partida registrada ainda.\nJogue uma partida para aparecer aqui!</string>
+    <string name="historico_erro">Não foi possível consultar o servidor.\n%1$s</string>
+    <string name="log_titulo">Últimas chamadas HTTP</string>
+    <string name="log_vazio">Nenhuma chamada HTTP feita ainda.</string>
+    <string name="ok">OK</string>
+</resources>
