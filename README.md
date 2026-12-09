@@ -2,7 +2,8 @@
 
 Jogo Android desenvolvido em **Java + layouts XML** (Android Studio) para o Trabalho Final de Desenvolvimento Android, com integração a um WebService REST (JSON) para registrar e consultar partidas.
 
-**Aluno:** Rodrigo Pinheiro de Queiroz — Análise e Desenvolvimento de Sistemas, PUC Goiás
+**Alunos:** Filipe Costa Junqueira, Rodrigo Pinheiro de Queiroz 
+— Análise e Desenvolvimento de Sistemas, PUC Goiás
 
 ---
 
